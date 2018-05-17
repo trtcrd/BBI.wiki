@@ -1,0 +1,49 @@
+# Welcome to the BBI wiki
+
+The biotic indices included in this package are:
+
+## AMBI (Borja et al., 2000)
+formula : _AMBI = [(0xGI)+(1.5xGII)+(3xGIII)+(4.5xGIV)+(6xGV)] / 100_
+
+where _GI_ - _GV_ are the relative abundance of all taxa belonging to respective ecological groups.<br/><br/>
+The ecological quality status are defined:<br/>
+0   < AMBI < 1.2 = very good<br/>
+1.2 < AMBI < 3.3 = good<br/>
+3.3 < AMBI < 4.3 = moderate<br/>
+4.3 < AMBI < 5.5 = bad<br/>
+5.5 < AMBI < 6   = very bad<br/>
+
+## ISI 2012 (Rygg 2002)
+formula : _ISI = ∑ws / Ns_
+
+where _w_ is the ecological weight of the taxa _s_, and _N_ is the number of taxa with an ISI weight in the sample.<br/><br/>
+The ecological quality status are defined:<br/>
+0   < ISI < 4.5 = very good<br/>
+4.5 < ISI < 6.1 = good<br/>
+6.1 < ISI < 7.5 = moderate<br/>
+7.5 < ISI < 9.6 = bad<br/>
+9.6 < ISI < 13  = very bad<br/>
+
+## NSI (Rygg & Norling, 2013)
+formula : _NSI = ∑aws / TotA_
+
+where _a_ is the abundance, _w_ is the sensitivity value of the taxa _s_, and _TotA_ is the total abundance of taxa with a sensitivity value present in the sample.<br/><br/>
+The ecological quality status are defined:<br/>
+0   < ISI < 4.5 = very bad<br/>
+4.5 < ISI < 6.1 = bad<br/>
+6.1 < ISI < 7.5 = moderate<br/>
+7.5 < ISI < 9.6 = good<br/>
+9.6 < ISI < 13  = very good<br/>
+
+## NQI1 (Rygg & Norling, 2013)
+formula : _NQI1 = 0.5x(1-AMBI/7)+0.5[log(Sambi)/log(log(∑Nambi))]/2.7 x ∑Nambi / (∑Nambi + 5)_
+
+where _AMBI_ is the AMBI index value for the sample, _Sambi_ is the number of taxa with an ecological group, _Nambi_ is the total abundance of taxa with an ecological group.<br/><br/>
+The ecological quality status are defined:<br/>
+0    < NQI1 < 0.31 = very bad<br/>
+0.31 < NQI1 < 0.49 = bad<br/>
+0.49 < NQI1 < 0.63 = moderate<br/>
+0.63 < NQI1 < 0.82 = good<br/>
+0.82 < NQI1 < 1  = very good<br/>
+
+
