@@ -47,3 +47,14 @@ The ecological quality status are defined:<br/>
 0.82 < NQI1 < 1  = very good<br/>
 
 
+## BENTIX
+formula : _BENTIX = [(6xGI)+2x(GII+GIII)] / 100_
+
+where _GI_ - _GIII_ are the relative abundance of all taxa belonging to respective ecological groups.<br/><br/>
+The ecological quality status are defined:<br/>
+0    < BENTIX < 2 = very bad<br/>
+2 < BENTIX < 2.5 = bad<br/>
+2.5 < BENTIX < 3.5 = moderate<br/>
+3.5 < BENTIX < 4.5 = good<br/>
+4.5 < BENTIX < 6  = very good<br/>
+
