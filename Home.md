@@ -62,17 +62,10 @@ The ecological quality status are defined:<br/>
 
 # References
 <br/>
-Borja, A., Franco, J., Pérez, V., 2000. A Marine Biotic Index to Establish the Ecological Quality of Soft-Bottom Benthos Within European Estuarine and Coastal Environments. Marine Pollution Bulletin 40, 1100–1114. doi:10.1016/S0025-326X(00)00061-8
+Borja, A., Franco, J., Pérez, V., 2000. A Marine Biotic Index to Establish the Ecological Quality of Soft-Bottom Benthos Within European Estuarine and Coastal Environments. Marine Pollution Bulletin 40, 1100–1114. doi:10.1016/S0025-326X(00)00061-8 [PDF](http://www.ecasa.org.uk/Documents/AMBI-MarineBioticIndex.pdf)
 
-[PDF](http://www.ecasa.org.uk/Documents/AMBI-MarineBioticIndex.pdf)
-<br/>
-<br/>
-Rygg, B., 2013. Norwegian Sensitivity Index (NSI) for marine macroinvertebrates, and an update of Indicator Species Index (ISI). Norwegian Institute for Water Research 
+Rygg, B., 2013. Norwegian Sensitivity Index (NSI) for marine macroinvertebrates, and an update of Indicator Species Index (ISI). Norwegian Institute for Water Research  [PDF](https://www.researchgate.net/profile/Brage_Rygg/publication/235911123_REPORT_SNO_6475-2013_Norwegian_Sensitivity_Index_NSI_for_marine_macroinvertebrates_and_an_update_of_Indicator_Species_Index_ISI/links/02bfe5140c99d9b533000000/REPORT-SNO-6475-2013-Norwegian-Sensitivity-Index-NSI-for-marine-macroinvertebrates-and-an-update-of-Indicator-Species-Index-ISI.pdf)
 
-[PDF](https://www.researchgate.net/profile/Brage_Rygg/publication/235911123_REPORT_SNO_6475-2013_Norwegian_Sensitivity_Index_NSI_for_marine_macroinvertebrates_and_an_update_of_Indicator_Species_Index_ISI/links/02bfe5140c99d9b533000000/REPORT-SNO-6475-2013-Norwegian-Sensitivity-Index-NSI-for-marine-macroinvertebrates-and-an-update-of-Indicator-Species-Index-ISI.pdf)
-<br/>
-<br/>
 Rygg, B., 2002. Indicator species index for assessing benthic ecological quality in marine waters of Norway. Norwegian Institute for Water Research
-<br/>
-<br/>
+
 
