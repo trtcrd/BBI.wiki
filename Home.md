@@ -65,7 +65,6 @@ The ecological quality status are defined:<br/>
 Borja, A., Franco, J., Pérez, V., 2000. A Marine Biotic Index to Establish the Ecological Quality of Soft-Bottom Benthos Within European Estuarine and Coastal Environments. Marine Pollution Bulletin 40, 1100–1114. doi:10.1016/S0025-326X(00)00061-8
 
 [PDF](http://www.ecasa.org.uk/Documents/AMBI-MarineBioticIndex.pdf)
-
 <br/>
 <br/>
 Rygg, B., 2013. Norwegian Sensitivity Index (NSI) for marine macroinvertebrates, and an update of Indicator Species Index (ISI). Norwegian Institute for Water Research 
