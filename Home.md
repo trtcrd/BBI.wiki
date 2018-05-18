@@ -58,3 +58,11 @@ The ecological quality status are defined:<br/>
 3.5 < BENTIX < 4.5 = good<br/>
 4.5 < BENTIX < 6  = very good<br/>
 
+
+
+# References
+
+Borja, A., Franco, J., Pérez, V., 2000. A Marine Biotic Index to Establish the Ecological Quality of Soft-Bottom Benthos Within European Estuarine and Coastal Environments. _Mar. Pollut. Bull._ 40, 1100–1114. doi:10.1016/S0025-326X(00)00061-8
+Rygg, B., 2013. Norwegian Sensitivity Index (NSI) for marine macroinvertebrates, and an update of Indicator Species Index (ISI). _Norwegian Institute for Water Research_
+Rygg, B., 2002. Indicator species index for assessing benthic ecological quality in marine waters of Norway. _Norwegian Institute for Water Research_
+
